@@ -1,0 +1,6 @@
+# Estado de sesión y copias automáticas: cambian en cada uso y contienen rutas locales.
+session.xml
+session.xml.*
+backup/
+*.bak
+*.log

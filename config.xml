@@ -6,18 +6,7 @@
         <Find name="a" />
         <Replace name="" />
     </FindHistory>
-    <History nbMaxFile="10" inSubMenu="no" customLength="-1">
-        <File filename="C:\Users\lokom\Documents\Cosas de java\PrimerPrograma.java" />
-        <File filename="C:\Users\lokom\Documents\Apuntes programación\Lenguaje de marcas\UD1.xml" />
-        <File filename="C:\Users\lokom\Documents\hd2\autoscript.ct" />
-        <File filename="C:\Users\lokom\Documents\hd2\mergefix.ct" />
-        <File filename="C:\Users\lokom\Documents\hd2\autohotkey.ahk" />
-        <File filename="C:\Users\lokom\Documents\ProyectoDocker\docker-compose.yml" />
-        <File filename="C:\Users\lokom\Documents\ProyectoDocker\web\index.php" />
-        <File filename="C:\Users\lokom\Documents\ProyectoDocker\provision.sh" />
-        <File filename="C:\Users\lokom\Documents\ProyectoDocker\Vagrantfile" />
-        <File filename="C:\Program Files\Notepad++\change.log" />
-    </History>
+    <History nbMaxFile="10" inSubMenu="no" customLength="-1" />
     <ProjectPanels>
         <ProjectPanel id="0" workSpaceFile="" />
         <ProjectPanel id="1" workSpaceFile="" />
